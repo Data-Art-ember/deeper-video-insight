@@ -1,0 +1,28 @@
+name: Bug report
+description: Something fails or returns a wrong result.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Do not attach private media, transcripts, personal paths, cookies or access tokens.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: Command, expected result and actual result.
+    validations:
+      required: true
+  - type: textarea
+    id: state
+    attributes:
+      label: State files
+      description: Paste the relevant part of run_status.json or timings.json, with paths removed.
+    validations:
+      required: false
+  - type: input
+    id: platform
+    attributes:
+      label: Platform
+      placeholder: macOS 15, M2, Python 3.11
+    validations:
+      required: true

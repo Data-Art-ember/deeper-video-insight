@@ -1,0 +1,47 @@
+1
+00:00:00,450 --> 00:00:04,146
+Two frames. That's how long this title stays on screen.
+
+2
+00:00:04,466 --> 00:00:07,514
+Miss them, and part of the story disappears.
+
+3
+00:00:07,834 --> 00:00:09,850
+Meet Deeper Video Insight.
+
+4
+00:00:10,170 --> 00:00:14,706
+It starts on your machine. A local model turns speech into a timeline.
+
+5
+00:00:15,026 --> 00:00:19,610
+DVI selects frames, so you can see what happened alongside what was said.
+
+6
+00:00:19,930 --> 00:00:23,770
+The speaker says three steps. The slide shows four.
+
+7
+00:00:24,090 --> 00:00:27,354
+Ask Claude Code or Codex to check the difference.
+
+8
+00:00:27,674 --> 00:00:31,394
+Need a closer look? Pull more frames from that exact moment.
+
+9
+00:00:31,714 --> 00:00:34,714
+Use basic mode for a clear account of the story.
+
+10
+00:00:35,034 --> 00:00:39,114
+Go advanced to choose your own fields and export validated JSON.
+
+11
+00:00:39,434 --> 00:00:42,218
+Every finding has a trail back to the video.
+
+12
+00:00:42,538 --> 00:00:46,522
+Deeper Video Insight. Open source. On GitHub.

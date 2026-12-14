@@ -1,0 +1,1 @@
+{"project_id":"mentions_demo","schema_version":"1","fields":{"mentioned_entities":{"description":"Đối tượng được nhắc, chỉ lấy khi có bằng chứng","value_schema":{"type":"array","items":{"type":"string"}}}}}

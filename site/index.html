@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Deeper Video Insight · Local video analysis with AI</title>
+<meta name="description" content="Trace a video analysis back to its frames, captions and speech. Prepare evidence locally, review with your AI assistant and export JSON.">
+<meta property="og:image" content="https://tranquangtamvn-code.github.io/deeper-video-insight/assets/og.png">
+<link rel="icon" href="assets/favicon.svg">
+<link rel="stylesheet" href="assets/site.css">
+<script defer src="assets/site.js"></script>
+<header id="film">
+<nav><strong>◩ DVI</strong><a href="#process">Workflow</a><a href="#bench">Benchmark</a><a href="#start">Quickstart</a><a href="https://github.com/tranquangtamvn-code/deeper-video-insight">GitHub ↗</a></nav>
+<div class="intro">
+<small>OPEN SOURCE &nbsp; / &nbsp; VIDEO ANALYSIS</small>
+<h1>Deeper Video<br><i>Insight</i></h1>
+<p>Find the moment behind an answer. Match speech to frames on your machine, then ask your AI assistant to check the evidence.</p>
+<button id="watch">▶ &nbsp; Watch the film &nbsp; · &nbsp; 0:48</button>
+</div>
+<div class="deck"><small id="stamp">00:00.0</small><label><canvas aria-hidden="true"></canvas><input type="range" value="0" min="0" max="47.8" step="0.1" aria-label="Choose film start time"></label><small>00:47.9</small></div>
+</header>
+<dialog aria-label="Introduction film"><button id="close">Close ×</button><video controls playsinline preload="none" src="assets/DVI.mp4" aria-label="DVI introduction with English subtitles"></video><a href="assets/DVI.srt" download>English subtitles ↓</a></dialog>
+<main>
+<section id="process">
+<small>01 &nbsp; / &nbsp; WORKFLOW</small>
+<h2>What if the speaker says <i>three</i><br>and the slide shows <i>four?</i></h2>
+<div class="pair"><p><b>V5 &nbsp; Basic</b>Start with a local transcript and up to 24 frames. Ask Claude Code, Codex, Gemini or DeepSeek to compare what was said with what appears on screen. Keep both readings with their sources.</p>
+<p><b>V6 &nbsp; Advanced</b>Request a closer look at selected products and labels. Define your own fields and validate the AI reply to get one JSON result per video. Custom fields also work with V5.</p></div>
+<figure><img src="assets/pipeline.svg" alt="Audio and video sampling feed an AI review. Insufficient evidence triggers a narrower search before the narrative and optional JSON export."></figure>
+<div class="links"><a href="assets/pipeline.svg" target="_blank">Full diagram ↗</a><a href="assets/pipeline.svg" download>SVG ↓</a><a id="png" href="assets/pipeline.png" download="dvi-pipeline.png">PNG ↓</a></div>
+</section>
+<section id="bench">
+<small>02 &nbsp; / &nbsp; BENCHMARK &nbsp; · &nbsp; M2 AIR, 16 GB FOR DVI</small>
+<h2>Six clips. <i>333.7 seconds.</i></h2>
+<p>Four narrated videos and two with music. Each run covered the same six Vietnamese clips. DVI stops here at local preparation. The standalone models also answered questions.</p>
+<div class="scroll"><table>
+<thead><tr><th>Run</th><th>Videos</th><th>Total</th><th>Per clip</th><th>Uncached tokens</th></tr></thead>
+<tbody>
+<tr><th colspan="5">LOCAL PREPARATION &nbsp; / &nbsp; BEFORE AI REVIEW</th></tr>
+<tr><td>DVI V5 · fresh</td><td>6</td><td>148.09 s</td><td>24.68 s</td><td>0 hosted</td></tr>
+<tr><td>DVI V5 · reuse saved results</td><td>6</td><td>0.46 s</td><td>0.08 s</td><td>0 hosted</td></tr>
+<tr><th colspan="5">STANDALONE &nbsp; / &nbsp; LOW REASONING</th></tr>
+<tr><td>Gemini 4 Hydrogen</td><td>6</td><td>158 s</td><td>26.3 s</td><td>—</td></tr>
+<tr><td>Gemini 4 Neon</td><td>6</td><td>249 s</td><td>41.5 s</td><td>—</td></tr>
+<tr><td>Gemini 4 Carbon</td><td>6</td><td>278 s</td><td>46.3 s</td><td>—</td></tr>
+<tr><td>GPT-6.3 Astra</td><td>6</td><td>—</td><td>—</td><td>192,505</td></tr>
+</tbody></table></div>
+<p class="note">Gemini totals sum individual tasks. Astra includes one audio retry. Dashes mark unavailable data. We have no paired timing or token counts for DVI with Claude Code or Codex.</p>
+<div class="pair"><p><b>✓ 36.9% less time</b>One model load per batch cut processing from 365 to 230.5 seconds in a separate ten-clip test. All ten transcripts and timestamps matched.</p><p><b>✓ 67.6% less storage</b>Verified WAV cleanup reduced stored audio and text from 10.77 to 3.49 MiB in a separate five-clip test.</p></div>
+<a href="https://github.com/tranquangtamvn-code/deeper-video-insight/blob/main/docs/benchmark.md">Read the measurements and limits ↗</a>
+</section>
+<section id="start">
+<small>03 &nbsp; / &nbsp; QUICKSTART</small>
+<h2>Bring <i>one video.</i></h2>
+<p>Start on Apple Silicon with Python 3.11, uv, Git, FFmpeg and 10 GB free. The first setup downloads the speech model.</p>
+<pre><code>git clone https://github.com/tranquangtamvn-code/deeper-video-insight.git
+cd deeper-video-insight
+sh portable/setup.sh
+.venv/bin/python download_models.py
+./run_video.command '/path/to/video.mp4' --out runs/clip</code></pre>
+<button id="copy">Copy commands</button>
+<p>Review the files before sharing them. A hosted assistant can send selected content to its provider.</p>
+<div class="links"><a href="https://github.com/tranquangtamvn-code/deeper-video-insight/blob/main/docs/assistants.md">AI review guide ↗</a><a href="https://github.com/tranquangtamvn-code/deeper-video-insight/tree/main/examples/video_review">Configure JSON ↗</a></div>
+</section>
+</main>
+<footer>◩ DVI &nbsp; / &nbsp; v0.2.0 &nbsp; / &nbsp; MIT <a href="#film">Back to top ↑</a></footer>
+</html>

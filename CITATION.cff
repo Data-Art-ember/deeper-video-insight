@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: DVI - Deeper Video Insight
+message: If you use DVI in your work, cite this repository.
+type: software
+authors:
+  - family-names: Tran
+    given-names: Tam
+repository-code: https://github.com/tranquangtamvn-code/deeper-video-insight
+license: MIT
+version: 0.2.0
+date-released: 2026-12-15

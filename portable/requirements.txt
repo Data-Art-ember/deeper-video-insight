@@ -1,0 +1,14 @@
+huggingface-hub==2.6.0
+jsonschema==4.26.0
+librosa==0.11.0
+numpy==2.4.6
+opencv-python==5.1.0.95
+pillow==13.0.0
+safetensors==0.8.0
+scipy==1.17.1
+soundfile==0.14.0
+tokenizers==0.23.3
+torch==2.15.0
+torchaudio==2.11.1
+torchcodec==1.0.0
+transformers @ git+https://github.com/huggingface/transformers@4d3c8dcf9064055d92f5ff36b6b5e25706cb79c0

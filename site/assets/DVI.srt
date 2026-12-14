@@ -1,47 +1,87 @@
 1
-00:00:00,450 --> 00:00:04,146
-Two frames. That's how long this title stays on screen.
+00:00:00,450 --> 00:00:03,474
+Quick. Where's the show, and when do doors open?
 
 2
-00:00:04,466 --> 00:00:07,514
-Miss them, and part of the story disappears.
+00:00:07,823 --> 00:00:09,695
+Did you catch the change?
 
 3
-00:00:07,834 --> 00:00:09,850
-Meet Deeper Video Insight.
+00:00:09,925 --> 00:00:13,285
+The entire announcement was on screen. Nobody said a word.
 
 4
-00:00:10,170 --> 00:00:14,706
-It starts on your machine. A local model turns speech into a timeline.
+00:00:13,515 --> 00:00:16,731
+Run a speech transcript alone, and you get no answer.
 
 5
-00:00:15,026 --> 00:00:19,610
-DVI selects frames, so you can see what happened alongside what was said.
+00:00:16,961 --> 00:00:18,833
+Meet Deeper Video Insight.
 
 6
-00:00:19,930 --> 00:00:23,770
-The speaker says three steps. The slide shows four.
+00:00:19,063 --> 00:00:22,375
+It gives your AI assistant a way to check the actual frames.
 
 7
-00:00:24,090 --> 00:00:27,354
-Ask Claude Code or Codex to check the difference.
+00:00:22,605 --> 00:00:25,869
+Start with one video. Two tracks come into focus.
 
 8
-00:00:27,674 --> 00:00:31,394
-Need a closer look? Pull more frames from that exact moment.
+00:00:26,099 --> 00:00:29,387
+On your machine, a local model puts speech on a timeline.
 
 9
-00:00:31,714 --> 00:00:34,714
-Use basic mode for a clear account of the story.
+00:00:29,617 --> 00:00:33,145
+In parallel, DVI picks frames across the video.
 
 10
-00:00:35,034 --> 00:00:39,114
-Go advanced to choose your own fields and export validated JSON.
+00:00:33,375 --> 00:00:36,279
+Now, give Claude Code or Codex the evidence.
 
 11
-00:00:39,434 --> 00:00:42,218
-Every finding has a trail back to the video.
+00:00:36,509 --> 00:00:39,773
+Ask it to read the text on screen and compare it with the caption.
 
 12
-00:00:42,538 --> 00:00:46,522
-Deeper Video Insight. Open source. On GitHub.
+00:00:40,003 --> 00:00:43,123
+The caption says Pier Nine. But watch the last second.
+
+13
+00:00:43,353 --> 00:00:47,073
+Request four frames per second. Freeze it. Right there.
+
+14
+00:00:47,303 --> 00:00:50,639
+Venue changed. Pier Six. Doors at eight.
+
+15
+00:00:50,869 --> 00:00:54,421
+Keep the original caption. Cite the new venue from the frame.
+
+16
+00:00:54,651 --> 00:00:58,131
+In basic mode, follow the story, moment by moment.
+
+17
+00:00:58,361 --> 00:01:01,985
+Go advanced to inspect small details, like a label on a bottle.
+
+18
+00:01:02,215 --> 00:01:05,359
+Choose the fields you want. Your assistant fills them in.
+
+19
+00:01:05,589 --> 00:01:09,693
+DVI checks the reply and saves structured JSON for each video.
+
+20
+00:01:09,923 --> 00:01:13,547
+One folder. A searchable record of what happened, and where.
+
+21
+00:01:13,777 --> 00:01:17,449
+Deeper Video Insight. Find the frame that changes the story.
+
+22
+00:01:17,679 --> 00:01:19,551
+See for yourself.

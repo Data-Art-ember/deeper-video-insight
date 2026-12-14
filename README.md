@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://tranquangtamvn-code.github.io/deeper-video-insight/">Website</a> ·
-  <a href="https://tranquangtamvn-code.github.io/deeper-video-insight/#film">Watch the 48-second film</a> ·
+  <a href="https://tranquangtamvn-code.github.io/deeper-video-insight/#film">Watch the 81-second film</a> ·
   <a href="docs/architecture.md">Architecture</a> ·
   <a href="docs/pipeline-v5.md">V5 guide</a> ·
   <a href="docs/pipeline-v6.md">V6 guide</a>
@@ -21,7 +21,7 @@
 
 DVI turns a video into a time-coded transcript and a set of frames you can inspect. Ask Claude Code, Codex, Gemini or DeepSeek to review the material, explain a sequence and cite the exact moment behind each answer. You choose what to share. A hosted assistant may send data to its provider.
 
-Imagine a tutorial where the speaker describes three steps while the slide lists four. DVI keeps both sources. You can ask for a closer look, check the original frame and export your own JSON.
+**What if nobody speaks?** In the film, a concert post says Pier 9. The final on-screen notice moves the show to Pier 6. Music plays throughout the example. Ask a vision-capable assistant to inspect the survey, request four frames per second around the change, and cite the frame at 00:03.25. Keep the caption and the update separate. This fictional example illustrates the review process. Sampling can miss brief text.
 
 ## Choose a mode
 

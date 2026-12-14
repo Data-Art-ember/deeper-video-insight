@@ -1,35 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900" role="img" aria-labelledby="title">
-<title id="title">How DVI checks video evidence and exports reviewed JSON</title>
-<rect width="1440" height="900" rx="24" fill="#fbfdff"/>
-<defs><marker id="a" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#6384a3"/></marker></defs>
-<g fill="none" stroke="#6384a3" stroke-width="2.5" marker-end="url(#a)">
-<path d="M720 94V124"/>
-<path d="M640 194V210H414V234"/>
-<path d="M800 194V210H1026V234"/>
-<path d="M414 304V324H608V344"/>
-<path d="M1026 304V324H832V344"/>
-<path d="M720 414V467"/>
-<path d="M940 379H1176V467"/>
-<path d="M986 504H911"/>
-<path d="M530 504H454"/>
-<path d="M264 468V379H499"/>
-<path d="M720 538V591"/>
-<path d="M720 662V695"/>
-<path d="M720 766V799"/>
-</g><g font-family="Arial,sans-serif" text-anchor="middle" fill="#102948">
-<rect x="465" y="24" width="510" height="70" rx="12" fill="#eef5fc" stroke="#94aec8"/><text fill="#102948" x="720" y="52" font-size="21" font-weight="bold">Choose the scope</text><text fill="#102948" x="720" y="77" font-size="18">V5 Basic or V6 Advanced</text>
-<rect x="500" y="124" width="440" height="70" rx="12" fill="#eef5fc" stroke="#94aec8"/><text fill="#102948" x="720" y="152" font-size="21" font-weight="bold">Open the video</text><text fill="#102948" x="720" y="177" font-size="18">FFmpeg · metadata and audio</text>
-<rect x="184" y="234" width="460" height="70" rx="12" fill="#eef5fc" stroke="#94aec8"/><text fill="#102948" x="414" y="262" font-size="21" font-weight="bold">Transcribe speech with timestamps</text><text fill="#102948" x="414" y="287" font-size="18">Cohere Transcribe 2 · one load per batch</text>
-<rect x="796" y="234" width="460" height="70" rx="12" fill="#eef5fc" stroke="#94aec8"/><text fill="#102948" x="1026" y="262" font-size="21" font-weight="bold">Select representative frames</text><text fill="#102948" x="1026" y="287" font-size="18">OpenCV · up to 24 survey frames</text>
-<rect x="500" y="344" width="440" height="70" rx="12" fill="#eef5fc" stroke="#94aec8"/><text fill="#102948" x="720" y="372" font-size="21" font-weight="bold">Compare speech, captions and frames</text><text fill="#102948" x="720" y="397" font-size="18">AI review · check each source separately</text>
-<rect x="74" y="468" width="380" height="70" rx="12" fill="#086daf" stroke="#94aec8"/><text fill="white" x="264" y="496" font-size="21" font-weight="bold">Inspect a shorter interval</text><text fill="white" x="264" y="521" font-size="18">Request 1, 2 or 4 frames per second</text>
-<rect x="986" y="468" width="380" height="70" rx="12" fill="#086daf" stroke="#94aec8"/><text fill="white" x="1176" y="496" font-size="21" font-weight="bold">V6 · Check selected products</text><text fill="white" x="1176" y="521" font-size="18">Zoom in on labels and packaging</text>
-<rect x="530" y="468" width="380" height="70" rx="12" fill="#086daf" stroke="#94aec8"/><text fill="white" x="720" y="496" font-size="21" font-weight="bold">Is the evidence sufficient?</text><text fill="white" x="720" y="521" font-size="18">Match references to the question</text>
-<rect x="485" y="592" width="470" height="70" rx="12" fill="#eef5fc" stroke="#94aec8"/><text fill="#102948" x="720" y="620" font-size="21" font-weight="bold">Build the narrative</text><text fill="#102948" x="720" y="645" font-size="18">Give each section a time range and source</text>
-<rect x="485" y="696" width="470" height="70" rx="12" fill="#eef5fc" stroke="#94aec8"/><text fill="#102948" x="720" y="724" font-size="21" font-weight="bold">Validate your custom fields</text><text fill="#102948" x="720" y="749" font-size="18">Optional · project_result.json per video</text>
-<rect x="485" y="800" width="470" height="70" rx="12" fill="#eef5fc" stroke="#94aec8"/><text fill="#102948" x="720" y="828" font-size="21" font-weight="bold">Search across videos</text><text fill="#102948" x="720" y="853" font-size="18">QA.jsonl · one record per video</text>
-<text x="377" y="366" font-size="18">Review again</text>
-<text x="1060" y="366" font-size="18">Need label detail</text>
-<text x="492" y="491" font-size="18">No</text>
-<text x="754" y="571" font-size="18">Yes</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1020" viewBox="0 0 1600 1020" role="img" aria-label="DVI video review workflow">
+ <defs><radialGradient id="sky" cx=".8" cy=".3" r=".85"><stop stop-color="#1d3953"/><stop offset="1" stop-color="#071123"/></radialGradient>
+ <marker id="tip" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path fill="#8cbfdd" d="M0 0 L6 3 L0 6Z"/></marker></defs>
+ <rect width="1600" height="1020" rx="28" fill="url(#sky)"/>
+ <g font-family="Arial,sans-serif" fill="#f6f8ff">
+ <text x="53" y="82" font-size="48" font-weight="bold">Deeper Video <tspan font-family="Georgia,serif" font-style="italic" fill="#ffd398">Insight</tspan></text>
+ <text x="1540" y="75" text-anchor="end" font-family="monospace" font-size="22" letter-spacing="3">LOCAL PROCESSING   /   AI REVIEW</text>
+ <g fill="none" stroke="#8cbfdd" stroke-width="3" marker-end="url(#tip)">
+<path d="M800 251V279H458V302"/>
+<path d="M800 251V279H1142V302"/>
+<path d="M458 417V450H686V483"/>
+<path d="M1142 417V450H914V483"/>
+<path d="M570 713H513"/>
+<path d="M278 658V543H565"/>
+<path d="M1030 543H1322V653"/>
+<path d="M1092 713H1035"/>
+<path d="M800 598V653"/>
+<path d="M800 768V818"/>
+<path d="M570 878H513"/>
+<path d="M1030 878H1087"/>
+</g><g text-anchor="middle">
+<g transform="translate(800 196)"><rect x="-230" y="-55" width="460" height="110" rx="20" fill="#152945" stroke="#ffda9f" stroke-opacity=".58"/><text y="-5" font-size="30" font-weight="bold" fill="#f9fbff">Choose a video</text><text y="30" font-size="22" fill="#ffda9f">V5 Basic or V6 Advanced</text></g>
+<g transform="translate(458 362)"><rect x="-230" y="-55" width="460" height="110" rx="20" fill="#152945" stroke="#ffda9f" stroke-opacity=".58"/><text y="-5" font-size="30" font-weight="bold" fill="#f9fbff">Speech timeline</text><text y="30" font-size="22" fill="#ffda9f">Cohere Transcribe 2 · local</text></g>
+<g transform="translate(1142 362)"><rect x="-230" y="-55" width="460" height="110" rx="20" fill="#163c4d" stroke="#8feadc" stroke-opacity=".58"/><text y="-5" font-size="30" font-weight="bold" fill="#f9fbff">Frame survey</text><text y="30" font-size="22" fill="#8feadc">OpenCV · up to 24 frames</text></g>
+<g transform="translate(800 543)"><rect x="-230" y="-55" width="460" height="110" rx="20" fill="#152945" stroke="#ffda9f" stroke-opacity=".58"/><text y="-5" font-size="30" font-weight="bold" fill="#f9fbff">Compare the sources</text><text y="30" font-size="22" fill="#ffda9f">Speech, overlay and caption</text></g>
+<g transform="translate(278 713)"><rect x="-230" y="-55" width="460" height="110" rx="20" fill="#163c4d" stroke="#8feadc" stroke-opacity=".58"/><text y="-5" font-size="30" font-weight="bold" fill="#f9fbff">Inspect a moment</text><text y="30" font-size="22" fill="#8feadc">Pull 1, 2 or 4 frames per second</text></g>
+<g transform="translate(1322 713)"><rect x="-230" y="-55" width="460" height="110" rx="20" fill="#163c4d" stroke="#8feadc" stroke-opacity=".58"/><text y="-5" font-size="30" font-weight="bold" fill="#f9fbff">V6 · Inspect labels</text><text y="30" font-size="22" fill="#8feadc">Check products and packaging</text></g>
+<g transform="translate(800 713)"><rect x="-230" y="-55" width="460" height="110" rx="20" fill="#ffda9f" stroke="#744422" stroke-opacity=".58"/><text y="-5" font-size="30" font-weight="bold" fill="#081931">Enough evidence?</text><text y="30" font-size="22" fill="#744422">Check each claim against its source</text></g>
+<g transform="translate(800 878)"><rect x="-230" y="-55" width="460" height="110" rx="20" fill="#152945" stroke="#ffda9f" stroke-opacity=".58"/><text y="-5" font-size="30" font-weight="bold" fill="#f9fbff">Build the narrative</text><text y="30" font-size="22" fill="#ffda9f">Link each beat to a time and source</text></g>
+<g transform="translate(278 878)"><rect x="-230" y="-55" width="460" height="110" rx="20" fill="#152945" stroke="#ffda9f" stroke-opacity=".58"/><text y="-5" font-size="30" font-weight="bold" fill="#f9fbff">Custom fields</text><text y="30" font-size="22" fill="#ffda9f">Validate the AI reply as JSON</text></g>
+<g transform="translate(1322 878)"><rect x="-230" y="-55" width="460" height="110" rx="20" fill="#152945" stroke="#ffda9f" stroke-opacity=".58"/><text y="-5" font-size="30" font-weight="bold" fill="#f9fbff">Search across clips</text><text y="30" font-size="22" fill="#ffda9f">Keep a record in QA.jsonl</text></g>
+<text x="405" y="528" font-size="21" fill="#cfdeef">Review again</text>
+<text x="1175" y="528" font-size="21" fill="#cfdeef">Optional close-up</text>
+<text x="539" y="694" font-size="21" fill="#cfdeef">No</text>
+<text x="840" y="801" font-size="21" fill="#cfdeef">Yes</text>
+<text x="800" y="992" font-size="21" fill="#cfdeef">One video in  /  time-coded findings out</text>
+</g></g></svg>

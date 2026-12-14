@@ -1,87 +1,63 @@
 1
-00:00:00,450 --> 00:00:03,474
-Quick. Where's the show, and when do doors open?
+00:00:09,400 --> 00:00:13,264
+No voice. No caption. What can you learn from this review?
 
 2
-00:00:07,823 --> 00:00:09,695
-Did you catch the change?
+00:00:13,544 --> 00:00:16,352
+A speech transcript alone misses the whole story.
 
 3
-00:00:09,925 --> 00:00:13,285
-The entire announcement was on screen. Nobody said a word.
+00:00:16,632 --> 00:00:20,256
+Deeper Video Insight gives your assistant two ways to look closer.
 
 4
-00:00:13,515 --> 00:00:16,731
-Run a speech transcript alone, and you get no answer.
+00:00:20,536 --> 00:00:23,248
+Start with basic mode. Version five.
 
 5
-00:00:16,961 --> 00:00:18,833
-Meet Deeper Video Insight.
+00:00:23,528 --> 00:00:26,672
+A local frame survey shows how the review unfolds.
 
 6
-00:00:19,063 --> 00:00:22,375
-It gives your AI assistant a way to check the actual frames.
+00:00:26,952 --> 00:00:30,072
+Ask a vision model to read the words added by the creator.
 
 7
-00:00:22,605 --> 00:00:25,869
-Start with one video. Two tracks come into focus.
+00:00:30,352 --> 00:00:33,760
+One pump. Feels light. No sticky finish.
 
 8
-00:00:26,099 --> 00:00:29,387
-On your machine, a local model puts speech on a timeline.
+00:00:34,040 --> 00:00:37,496
+These are the creator's impressions. Keep them with the frames.
 
 9
-00:00:29,617 --> 00:00:33,145
-In parallel, DVI picks frames across the video.
+00:00:37,776 --> 00:00:39,648
+But which product did she use?
 
 10
-00:00:33,375 --> 00:00:36,279
-Now, give Claude Code or Codex the evidence.
+00:00:39,928 --> 00:00:42,040
+She never typed the brand in her review.
 
 11
-00:00:36,509 --> 00:00:39,773
-Ask it to read the text on screen and compare it with the caption.
+00:00:42,320 --> 00:00:45,368
+Switch to version six for a closer look at the packaging.
 
 12
-00:00:40,003 --> 00:00:43,123
-The caption says Pier Nine. But watch the last second.
+00:00:45,648 --> 00:00:49,344
+Pick the bottle. Find the clearest angle. Check the label.
 
 13
-00:00:43,353 --> 00:00:47,073
-Request four frames per second. Freeze it. Right there.
+00:00:49,624 --> 00:00:52,816
+Mivora. Dew Milk. Fifty milliliters.
 
 14
-00:00:47,303 --> 00:00:50,639
-Venue changed. Pier Six. Doors at eight.
+00:00:53,096 --> 00:00:56,912
+Now you know which words came from the creator, and which came from the bottle.
 
 15
-00:00:50,869 --> 00:00:54,421
-Keep the original caption. Cite the new venue from the frame.
+00:00:57,192 --> 00:01:02,280
+Keep the timestamps. Choose your fields. Export the reviewed results as JSON.
 
 16
-00:00:54,651 --> 00:00:58,131
-In basic mode, follow the story, moment by moment.
-
-17
-00:00:58,361 --> 00:01:01,985
-Go advanced to inspect small details, like a label on a bottle.
-
-18
-00:01:02,215 --> 00:01:05,359
-Choose the fields you want. Your assistant fills them in.
-
-19
-00:01:05,589 --> 00:01:09,693
-DVI checks the reply and saves structured JSON for each video.
-
-20
-00:01:09,923 --> 00:01:13,547
-One folder. A searchable record of what happened, and where.
-
-21
-00:01:13,777 --> 00:01:17,449
-Deeper Video Insight. Find the frame that changes the story.
-
-22
-00:01:17,679 --> 00:01:19,551
-See for yourself.
+00:01:02,560 --> 00:01:05,776
+Deeper Video Insight. See what the transcript missed.

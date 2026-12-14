@@ -6,7 +6,7 @@ function draw() {
   get('#stamp').textContent = (seconds >= 60 ? '01:' : '00:') + (seconds % 60).toFixed(1).padStart(4,'0')
   canvas.width = canvas.clientWidth * 2
   canvas.height = 100
-  const x = seconds / 80.8 * canvas.width
+  const x = seconds / 67.1 * canvas.width
   for (let n=0; n<canvas.width; n+=8) {
     const h = 5 + 35*Math.abs(Math.cos(n*.026)*Math.sin(n*.87))
     ctx.fillStyle = n<x ? '#ffdaa2' : '#c6d5ea'

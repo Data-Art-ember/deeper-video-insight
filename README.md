@@ -3,8 +3,8 @@
 <p align="center"><strong>Analyse video with local models and your AI assistant.</strong></p>
 
 <p align="center">
-  <a href="https://tranquangtamvn-code.github.io/deeper-video-insight/">Website</a> ·
-  <a href="https://tranquangtamvn-code.github.io/deeper-video-insight/#film">Watch the 81-second film</a> ·
+  <a href="https://data-art-ember.github.io/deeper-video-insight/">Website</a> ·
+  <a href="https://data-art-ember.github.io/deeper-video-insight/#film">Watch the 67-second film</a> ·
   <a href="docs/architecture.md">Architecture</a> ·
   <a href="docs/pipeline-v5.md">V5 guide</a> ·
   <a href="docs/pipeline-v6.md">V6 guide</a>
@@ -21,7 +21,9 @@
 
 DVI turns a video into a time-coded transcript and a set of frames you can inspect. Ask Claude Code, Codex, Gemini or DeepSeek to review the material, explain a sequence and cite the exact moment behind each answer. You choose what to share. A hosted assistant may send data to its provider.
 
-**What if nobody speaks?** In the film, a concert post says Pier 9. The final on-screen notice moves the show to Pier 6. Music plays throughout the example. Ask a vision-capable assistant to inspect the survey, request four frames per second around the change, and cite the frame at 00:03.25. Keep the caption and the update separate. This fictional example illustrates the review process. Sampling can miss brief text.
+**What if nobody speaks?** Watch the AI-generated skincare example. A creator writes “No sticky finish” on screen. The bottle says “MIVORA / DEW MILK / 50 mL.” A reviewer can use the V5 survey to read the overlay at 6.27 seconds, then inspect a V6 crop at 8.00 seconds to verify the packaging. Keep the creator’s opinion separate from the printed label. Frames are sampled, so brief text can be missed.
+
+[Try the nine-second music-only clip](https://github.com/Data-Art-ember/deeper-video-insight/releases/download/v0.2.2/review.mp4) · [See the V5 survey](https://github.com/Data-Art-ember/deeper-video-insight/releases/download/v0.2.2/survey.jpg) · [See the V6 detail](https://github.com/Data-Art-ember/deeper-video-insight/releases/download/v0.2.2/label.jpg)
 
 ## Choose a mode
 
@@ -139,7 +141,7 @@ These are baseline numbers from one machine and a small sample. There is no inde
 Requirements: Python 3.11, `uv`, FFmpeg with `ffprobe`, Git, about 10 GB free. Tested on macOS Apple Silicon. Linux and WSL2 are untested.
 
 ```sh
-git clone https://github.com/tranquangtamvn-code/deeper-video-insight.git
+git clone https://github.com/Data-Art-ember/deeper-video-insight.git
 cd deeper-video-insight
 sh portable/setup.sh
 .venv/bin/python download_models.py

@@ -6,7 +6,7 @@ Only the latest release on `main` receives security fixes.
 
 ## Report a vulnerability
 
-Use [private reporting](https://github.com/tranquangtamvn-code/deeper-video-insight/security/advisories/new). Do not open a public issue for a leak.
+Use [private reporting](https://github.com/Data-Art-ember/deeper-video-insight/security/advisories/new). Do not open a public issue for a leak.
 
 Include the affected file, the impact, and a minimal reproduction. Do not include real client data, cookies or access tokens.
 

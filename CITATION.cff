@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: Tran
     given-names: Tam
-repository-code: https://github.com/tranquangtamvn-code/deeper-video-insight
+repository-code: https://github.com/Data-Art-ember/deeper-video-insight
 license: MIT
-version: 0.2.1
+version: 0.2.2
 date-released: 2026-12-15
